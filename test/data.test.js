@@ -60,7 +60,9 @@ test('parts, sub-parts and proviso', () => {
 
 test('meta records the source file and its hash', () => {
   const s = meta.sources[0];
-  const hash = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, 'ingest', 'source', s.file))).digest('hex');
-  assert.equal(s.sha256, hash);
   assert.match(s.url, /^https:\/\/www\.thc\.nic\.in\//);
+  assert.match(s.sha256, /^[0-9a-f]{64}$/);
+  // ingest/source/ is git-ignored, so the file is compared only where it has been downloaded.
+  const file = path.join(root, 'ingest', 'source', s.file);
+  if (fs.existsSync(file)) assert.equal(s.sha256, crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'));
 });

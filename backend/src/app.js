@@ -5,18 +5,15 @@ const path = require('node:path');
 const express = require('express');
 const cors = require('cors');
 const { rateLimit } = require('express-rate-limit');
-const { ApiError, SOURCE_NAME, createPortsService } = require('./ports-service');
+const { ApiError, createLimitationService } = require('./service');
 
 const NAME = 'India Limitation Periods API';
 const ENDPOINTS = [
   'GET /health',
-  'GET /v1/ports[?coast=east|west]',
-  'GET /v1/traffic[?port=&from=&to=]',
-  'GET /v1/traffic/latest',
-  'GET /v1/ranking[?year=2024-25]',
-  'GET /v1/turnaround[?port=&from=&to=]',
-  'GET /v1/pre-berthing[?port=&from=&to=]',
-  'GET /v1/employment[?port=&year=]',
+  'GET /v1/articles[?division=suits|appeals|applications&limit=&offset=]',
+  'GET /v1/articles/{n}',
+  'GET /v1/search?q=[&limit=]',
+  'GET /v1/deadline?article=&start=YYYY-MM-DD[&sub=]',
   'GET /v1/meta',
 ];
 
@@ -25,7 +22,7 @@ const PAGES = ['/', '/docs', '/playground', '/guides', '/status', '/about'];
 
 function createApp(options = {}) {
   const app = express();
-  const service = options.service ?? createPortsService(options);
+  const service = options.service ?? createLimitationService(options);
   const { meta } = service;
 
   app.set('trust proxy', options.trustProxy ?? 1);
@@ -39,6 +36,7 @@ function createApp(options = {}) {
   );
 
   app.use((req, res, next) => {
+    res.setHeader('Cache-Control', 'no-store');
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('X-Frame-Options', 'DENY');
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
@@ -70,7 +68,7 @@ function createApp(options = {}) {
       meta: {
         ...extraMeta,
         attribution: meta.attribution,
-        source: SOURCE_NAME,
+        source: meta.source_name,
         source_url: meta.source_url,
         license: meta.license,
         latest_fetched_at: meta.latest_fetched_at,
@@ -84,9 +82,8 @@ function createApp(options = {}) {
     }
     sendOk(res, {
       name: NAME,
-      description: "Free, keyless REST API for annual cargo traffic, vessel turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official MoPSW tables.",
+      description: 'Free, keyless REST API for the 137 articles of the Schedule to India\'s Limitation Act, 1963, with a deadline estimate. Not legal advice.',
       counts: meta.counts,
-      coverage: meta.availability,
       endpoints: ENDPOINTS,
       rate_limit: '100 requests per 15 minutes per IP address on each server instance',
       status: 'operational',
@@ -114,23 +111,20 @@ function createApp(options = {}) {
 
   const v1 = express.Router();
   v1.use(limiter);
-  const cached = (res) => res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
+  const cached = (res) => res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400');
 
   const routeMap = [
-    ['/ports', (q) => service.listPorts(q)],
-    ['/traffic/latest', () => service.getLatestTraffic()],
-    ['/traffic', (q) => service.getTraffic(q)],
-    ['/ranking', (q) => service.getRanking(q)],
-    ['/turnaround', (q) => service.getTurnaround(q)],
-    ['/pre-berthing', (q) => service.getPreBerthing(q)],
-    ['/employment', (q) => service.getEmployment(q)],
+    ['/articles', (req) => service.listArticles(req.query)],
+    ['/articles/:n', (req) => service.getArticle(req.params.n)],
+    ['/search', (req) => service.search(req.query)],
+    ['/deadline', (req) => service.deadline(req.query)],
   ];
 
   for (const [route, fn] of routeMap) {
     v1.get(route, (req, res) => {
-      const { rows, meta: filters } = fn(req.query);
+      const { data, meta: extra } = fn(req);
       cached(res);
-      sendOk(res, rows, { count: rows.length, ...filters });
+      sendOk(res, data, extra);
     });
   }
 
