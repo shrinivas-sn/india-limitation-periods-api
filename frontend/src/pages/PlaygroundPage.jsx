@@ -42,25 +42,25 @@ export default function PlaygroundPage({ origin }) {
 
   return (
     <div className="wrap section">
-      <div className="measure">
+      <div>
         <h1>API playground</h1>
         <p>Run real GET requests against this deployment and read the JSON it returns.</p>
       </div>
-      <div className="preset-list" aria-label="Quick presets">
+      <div className="action-row" aria-label="Quick presets">
         {PRESETS.map(([label, preset]) => (
-          <button key={preset} type="button" className="button button--secondary" onClick={() => runQuery(preset)} disabled={loading}>
+          <button key={preset} type="button" className="text-button" onClick={() => runQuery(preset)} disabled={loading}>
             {label}
           </button>
         ))}
       </div>
       <form
-        className="form-grid"
+        className="form-row"
         onSubmit={(e) => {
           e.preventDefault();
           runQuery(path.trim());
         }}
       >
-        <label className="field" htmlFor="pg-path">
+        <label className="field field--wide" htmlFor="pg-path">
           <span>Request path</span>
           <input id="pg-path" value={path} onChange={(e) => setPath(e.target.value)} />
         </label>

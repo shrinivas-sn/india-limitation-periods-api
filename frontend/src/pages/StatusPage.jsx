@@ -5,7 +5,7 @@ export default function StatusPage() {
   const { meta, parts, amendments } = snapshot;
   return (
     <div className="wrap section">
-      <div className="measure">
+      <div>
         <h1>Status &amp; coverage</h1>
         <p>
           {meta.counts.articles} articles, {meta.counts.entries} separate periods (some articles have parts). Read on{' '}
@@ -27,13 +27,13 @@ export default function StatusPage() {
               <tr key={p.from}>
                 <td>{p.division}</td>
                 <td>{p.part || 'No parts'}</td>
-                <td>{p.from} to {p.to}</td>
+                <td className="nowrap">{p.from} to {p.to}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-      <section className="measure">
+      <section>
         <h2>Amendments footnoted in the source</h2>
         <ul className="plain">
           {amendments.map((a) => (

@@ -29,16 +29,16 @@ export default function HomePage({ origin }) {
   return (
     <>
       <section className="section">
-        <div className="wrap measure">
+        <div className="wrap">
           <h1>Limitation periods under the Limitation Act, 1963</h1>
-          <p className="lede">
+          <p>
             All 137 articles of the Schedule as JSON: what each covers, the period and the event that starts it. Free, no
             key. Results are estimates, not legal advice.
           </p>
 
-          <form className="slip" onSubmit={estimate}>
+          <form className="block" onSubmit={estimate}>
             <h2>Estimate a last date</h2>
-            <div className="form-grid">
+            <div className="form-row">
               <label className="field" htmlFor="home-article">
                 <span>Article (1 to 137)</span>
                 <input id="home-article" inputMode="numeric" value={article} onChange={(e) => setArticle(e.target.value)} />
@@ -74,7 +74,7 @@ export default function HomePage({ origin }) {
       <section className="section">
         <div className="wrap">
           <h2>Articles people look up often</h2>
-          <div className="table-scroll" role="region" aria-label="Common articles" tabIndex={0}>
+          <div className="table-scroll table-scroll--wide" role="region" aria-label="Common articles" tabIndex={0}>
             <table className="data-table">
               <thead>
                 <tr>
@@ -87,9 +87,9 @@ export default function HomePage({ origin }) {
               <tbody>
                 {common.map((row) => (
                   <tr key={row.ref}>
-                    <td><code className="unit-code">{row.ref}</code></td>
+                    <td className="nowrap">{row.ref}</td>
                     <td>{row.note}</td>
-                    <td><strong>{row.period}</strong></td>
+                    <td className="nowrap">{row.period}</td>
                     <td>{row.from}</td>
                   </tr>
                 ))}
@@ -100,7 +100,7 @@ export default function HomePage({ origin }) {
       </section>
 
       <section className="section">
-        <div className="wrap measure">
+        <div className="wrap">
           <h2>Quick start</h2>
           <CodeSnippet label="Search the Schedule" text={`curl "${origin}/v1/search?q=money+lent"`} />
           <CodeSnippet label="One article" text={`curl "${origin}/v1/articles/116"`} />
