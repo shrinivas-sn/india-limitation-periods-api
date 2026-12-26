@@ -18,7 +18,7 @@
 "17":"Price of trees or standing crops sold without an agreed credit period.",
 "18":"Payment for work done on request when no payment date was fixed.",
 "19":"Recovering money that was lent.",
-"20":"Recovering a loan that was given by cheque.",
+"20":"Recovering money lent, where the lender gave the loan by cheque.",
 "21":"Recovering a loan agreed to be repayable on demand. Note that the count starts with the loan, not the demand.",
 "22":"Recovering a deposit repayable on demand, including a bank balance. The count starts with the demand.",
 "23":"Recovering money you paid on behalf of the other person.",
