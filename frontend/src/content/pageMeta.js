@@ -3,32 +3,32 @@ import { SITE_NAME } from './site.js';
 
 const PAGES = {
   '/': {
-    title: `${SITE_NAME} — Keyless Indian Port Data`,
-    description: "Free, keyless REST API for cargo traffic, turnaround time, pre-berthing detention, and workforce across India's 12 major ports.",
+    title: `${SITE_NAME}: Limitation Act 1963`,
+    description: 'Free, keyless API for the 137 articles of the Limitation Act, 1963: periods, when time starts, search and a deadline estimate.',
   },
   '/docs': {
     title: `API Docs | ${SITE_NAME}`,
-    description: 'Endpoint reference, query parameters, error codes, response envelope, and live curl examples for India Limitation Periods API.',
+    description: 'Endpoint reference, parameters, error codes and curl examples for the India Limitation Periods API.',
   },
   '/playground': {
     title: `API Playground | ${SITE_NAME}`,
-    description: 'Try live GET requests against India Limitation Periods API for traffic, rankings, turnaround time, and employment.',
+    description: 'Try live requests: search the Limitation Act Schedule, open an article or estimate a filing deadline.',
   },
   '/guides': {
     title: `Guides | ${SITE_NAME}`,
-    description: 'Practical guides for ranking India major ports, querying legacy aliases, and interpreting turnaround and detention metrics.',
+    description: 'How to calculate a limitation deadline, recover money lent and count the days for a civil appeal in India.',
   },
   '/status': {
     title: `Status & Coverage | ${SITE_NAME}`,
-    description: 'Per-port dataset coverage, data.gov.in resource UUIDs, update dates, and reconciliation caveats for all 12 major ports.',
+    description: 'What the dataset covers, the source copy of the Act, footnoted amendments and the known gaps.',
   },
   '/about': {
     title: `About & Contact | ${SITE_NAME}`,
-    description: 'Why India Limitation Periods API exists, its official MoPSW source licence, maintainer details, and contact options.',
+    description: 'Why the India Limitation Periods API exists, where its text comes from, who maintains it and how to report issues.',
   },
   '/404': {
     title: `Page Not Found | ${SITE_NAME}`,
-    description: 'The requested page does not exist on India Limitation Periods API.',
+    description: 'The requested page does not exist on the India Limitation Periods API.',
   },
 };
 
@@ -39,15 +39,11 @@ export function metaForPath(route) {
     const guide = GUIDES.find((g) => g.id === id);
     if (guide) {
       const shortTitles = {
-        'india-major-ports-rankings-2024-25': 'Rank India Major Ports (FY 2024-25) | Major Ports API',
-        'compare-overseas-coastal-cargo': 'Overseas vs Coastal Cargo (1950-2025) | Major Ports API',
-        'turnaround-and-pre-berthing-metrics': 'Port Turnaround & Detention Metrics | Major Ports API',
+        'calculate-limitation-deadline-india': 'How to calculate a limitation deadline in India',
+        'limitation-period-money-lent-india': 'Limitation period to recover money lent in India',
+        'time-limit-to-file-civil-appeal-india': 'Time limit to file a civil appeal in India',
       };
-      return {
-        title: shortTitles[id] || `${guide.title.slice(0, 42)} | Major Ports API`,
-        description: guide.summary,
-        guide,
-      };
+      return { title: shortTitles[id] || guide.title, description: guide.summary, guide };
     }
   }
   return PAGES['/404'];

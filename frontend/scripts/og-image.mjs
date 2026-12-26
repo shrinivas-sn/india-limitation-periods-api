@@ -24,21 +24,21 @@ const html = `<!doctype html>
         margin: 0;
         width: 1200px;
         height: 630px;
-        background: #0e2233;
-        color: #f2f5f7;
-        font-family: system-ui, -apple-system, sans-serif;
+        background: #eef3ea;
+        color: #17241b;
+        font-family: Georgia, system-ui, -apple-system, sans-serif;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
         padding: 58px 66px;
         box-sizing: border-box;
-        border-top: 10px solid #0c5f73;
+        border-top: 10px solid #8c1f28;
       }
       .tag {
         display: inline-block;
         padding: 8px 16px;
         border-radius: 4px;
-        background: #0c5f73;
+        background: #8c1f28;
         color: #f2f5f7;
         font-family: ui-monospace, monospace;
         font-size: 21px;
@@ -52,7 +52,7 @@ const html = `<!doctype html>
       }
       p {
         font-size: 28px;
-        color: #c2d0da;
+        color: #2c3d31;
         margin: 0;
         max-width: 960px;
         line-height: 1.35;
@@ -63,32 +63,32 @@ const html = `<!doctype html>
         margin-top: 28px;
         font-family: ui-monospace, monospace;
       }
-      .stat strong { display: block; font-size: 36px; color: #5ed4e3; }
-      .stat span { font-size: 18px; color: #9eb4c4; }
+      .stat strong { display: block; font-size: 36px; color: #8c1f28; }
+      .stat span { font-size: 18px; color: #4c5b50; }
       .footer {
         display: flex;
         justify-content: space-between;
         font-family: ui-monospace, monospace;
         font-size: 21px;
-        color: #9eb4c4;
-        border-top: 1px solid #264158;
+        color: #4c5b50;
+        border-top: 1px solid #bccab4;
         padding-top: 22px;
       }
     </style>
   </head>
   <body>
     <div>
-      <span class="tag">KEYLESS REST API · CORS * · GODL</span>
+      <span class="tag">FREE · NO KEY</span>
       <h1>India Limitation Periods API</h1>
-      <p>Annual cargo traffic, turnaround time, pre-berthing detention &amp; workforce across all 12 Indian major ports (1950–2025).</p>
+      <p>The Schedule to the Limitation Act, 1963 as JSON: what each article covers, the period, and when time starts.</p>
       <div class="stats">
-        <div class="stat"><strong>12</strong><span>Major Ports</span></div>
-        <div class="stat"><strong>729</strong><span>Port-Year Rows</span></div>
-        <div class="stat"><strong>150.41</strong><span>MMT Paradip '24-25</span></div>
+        <div class="stat"><strong>137</strong><span>Articles</span></div>
+        <div class="stat"><strong>Search</strong><span>by plain words</span></div>
+        <div class="stat"><strong>Deadline</strong><span>estimate, not advice</span></div>
       </div>
     </div>
     <div class="footer">
-      <span>GET /v1/ports · /v1/traffic · /v1/ranking</span>
+      <span>GET /v1/articles · /v1/search · /v1/deadline</span>
       <span>india-limitation-periods-api.vercel.app</span>
     </div>
   </body>

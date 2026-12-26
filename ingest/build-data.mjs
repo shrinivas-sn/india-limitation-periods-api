@@ -134,6 +134,13 @@ const meta = {
   source_url: SOURCE_URL,
   license: 'Act of Parliament, reproduced with original commentary under section 52(1)(q)(ii) of the Copyright Act, 1957.',
   latest_fetched_at: RETRIEVED,
+  caveats: [
+    'Only the Schedule is served, not the sections of the Act.',
+    'State amendments are not included.',
+    'Special and local laws often set their own periods (section 29(2)).',
+    'No central amendment to the Schedule after 2019 was found in web searches; this was not checked against an official consolidated text.',
+    'Deadlines are estimates and are not legal advice.',
+  ],
   counts: { articles: articles.length, entries: articles.reduce((n, a) => n + a.entries.length, 0) },
   sources: [
     { file: PDF, url: SOURCE_URL, date: RETRIEVED, sha256: sha(PDF) },

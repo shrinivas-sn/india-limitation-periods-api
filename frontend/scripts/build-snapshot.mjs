@@ -8,35 +8,27 @@ const OUT_DIR = join(ROOT, 'frontend', 'src', 'generated');
 
 const read = (name) => JSON.parse(readFileSync(join(DATA, name), 'utf8'));
 
-const ports = read('ports.json');
-const traffic = read('traffic.json');
 const meta = read('meta.json');
+const articles = read('articles.json');
 
-const latest2024 = traffic
-  .filter((r) => r.year === '2024-25')
-  .map((r) => {
-    const p = ports.find((x) => x.slug === r.port);
-    return {
-      port: r.port,
-      short_name: p?.short_name ?? r.port,
-      state: p?.state ?? '',
-      coast: p?.coast ?? '',
-      year: r.year,
-      overseas_total: r.overseas_total,
-      coastal_total: r.coastal_total,
-      total_traffic: r.total_traffic,
-    };
-  })
-  .sort((a, b) => b.total_traffic - a.total_traffic);
-
-const paradipSeries = traffic
-  .filter((r) => r.port === 'paradip' && r.start_year >= 2005)
-  .map((r) => ({ year: r.year, total: r.total_traffic, overseas: r.overseas_total, coastal: r.coastal_total }));
+const COMMON = ['19', '22', '52', '54', '55', '65', '75', '113', '116(a)', '116(b)', '136', '137'];
+const entries = articles.flatMap((a) => a.entries);
+const common = COMMON.map((ref) => {
+  const e = entries.find((x) => x.ref === ref);
+  return { ref, note: e.plain_note, period: e.period.text, from: e.time_begins };
+});
+const parts = [];
+for (const a of articles) {
+  const last = parts.at(-1);
+  if (last && last.division === a.division && last.part === a.part) last.to = a.article;
+  else parts.push({ division: a.division, part: a.part, from: a.article, to: a.article });
+}
+const amendments = articles.filter((a) => a.amendments.length).map((a) => ({ article: a.article, notes: a.amendments }));
 
 mkdirSync(OUT_DIR, { recursive: true });
 writeFileSync(
   join(OUT_DIR, 'snapshot.json'),
-  `${JSON.stringify({ meta, ports, latest2024, paradipSeries }, null, 2)}\n`,
+  `${JSON.stringify({ meta, common, parts, amendments }, null, 2)}\n`,
   'utf8',
 );
-console.log(`[snapshot] wrote ${ports.length} ports, ${latest2024.length} 2024-25 rows`);
+console.log(`[snapshot] wrote ${articles.length} articles, ${common.length} common rows`);

@@ -4,6 +4,13 @@
   "source_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Limitation%20Act,%202019.pdf",
   "license": "Act of Parliament, reproduced with original commentary under section 52(1)(q)(ii) of the Copyright Act, 1957.",
   "latest_fetched_at": "2026-12-26",
+  "caveats": [
+    "Only the Schedule is served, not the sections of the Act.",
+    "State amendments are not included.",
+    "Special and local laws often set their own periods (section 29(2)).",
+    "No central amendment to the Schedule after 2019 was found in web searches; this was not checked against an official consolidated text.",
+    "Deadlines are estimates and are not legal advice."
+  ],
   "counts": {
     "articles": 137,
     "entries": 152
