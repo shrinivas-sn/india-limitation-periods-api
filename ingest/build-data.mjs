@@ -75,6 +75,7 @@ function lawNotes(text) {
   const out = [];
   if (/Criminal Procedure, 1898|that Code/.test(text)) out.push('This article names the Code of Criminal Procedure, 1898. That Code was replaced by the Code of 1973 and then by the Bharatiya Nagarik Suraksha Sanhita, 2023. Check how the reference applies before relying on it.');
   if (/Arbitration Act, 1940/.test(text)) out.push('The Arbitration Act, 1940 was repealed by the Arbitration and Conciliation Act, 1996. This article concerns the 1940 Act only.');
+  if (/rule \d+ .*Code of Civil Procedure, 1908/.test(text)) out.push('This article cites rules of the Code of Civil Procedure, 1908 as the Act prints them. That Code has been amended since 1963. Check what the cited rules say now.');
   return out;
 }
 

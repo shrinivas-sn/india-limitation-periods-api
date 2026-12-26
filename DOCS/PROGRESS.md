@@ -32,3 +32,5 @@ Next: step 4 checks (ui-audit, pre-pr), step 5 proof.
 | 119(a) | p22, thirty days, "The date of service of the notice of the making of the award;" | line 1211: "119. Under the Arbitration Act, 1940 (10 of 1940),-- (a) for the filing in court of an award; Thirty days. The date of service of the notice of the making of the award;" |
 
 All three match. Next: lead publishes, then re-run pre-pr checks against the live URL.
+
+- 26/12 21:46, lead: checker compared 232 values with page images, all matched. Fixed three small faults (article link in the deadline warning, Civil Procedure note on article 98, "How made" wording). `npm run verify` exit 0, real-data gate PASS. Next: publish.

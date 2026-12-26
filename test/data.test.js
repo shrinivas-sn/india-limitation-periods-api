@@ -66,3 +66,7 @@ test('meta records the source file and its hash', () => {
   const file = path.join(root, 'ingest', 'source', s.file);
   if (fs.existsSync(file)) assert.equal(s.sha256, crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'));
 });
+
+test('article 98 warns that the cited Civil Procedure rules may have changed', () => {
+  assert.match(articles.find((a) => a.article === 98).law_notes[0], /Code of Civil Procedure, 1908/);
+});

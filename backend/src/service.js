@@ -158,7 +158,7 @@ function createLimitationService(options = {}) {
     if (end.getUTCDay() === 0 || end.getUTCDay() === 6) {
       warnings.push(`The estimated last day is a ${weekday}. If the court is closed then, section 4 allows filing on the day it reopens. Court holidays are not checked here.`);
     }
-    if (article.explanation) warnings.push('This article has an Explanation that affects when time starts. Read it at /v1/articles.');
+    if (article.explanation) warnings.push(`This article has an Explanation that affects when time starts. Read it at /v1/articles/${article.article}.`);
     if (entry.proviso) warnings.push(entry.proviso);
     warnings.push(...article.law_notes);
     return {
