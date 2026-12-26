@@ -1,0 +1,4047 @@
+[
+ {
+  "article": 1,
+  "division": "suits",
+  "part": "Suits relating to accounts",
+  "description": "For the balance due on a mutual, open and current account, where there have been reciprocal demands between the parties.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "1",
+    "sub": null,
+    "description": "For the balance due on a mutual, open and current account, where there have been reciprocal demands between the parties.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The close of the year in which the last item admitted or proved is entered in the account; such year to be computed as in the account.",
+    "plain_note": "Money left over on a running account where each side has owed the other. The count starts at the end of the accounting year of the last admitted or proved entry."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 2,
+  "division": "suits",
+  "part": "Suits relating to accounts",
+  "description": "Against a factor for an account.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "2",
+    "sub": null,
+    "description": "Against a factor for an account.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the account is, during the continuance of the agency, demanded and refused or, where no such demand is made, when the agency terminates.",
+    "plain_note": "Claim against a factor (a selling agent) to account for dealings."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 3,
+  "division": "suits",
+  "part": "Suits relating to accounts",
+  "description": "By a principal against his agent for movable property received by the latter and not accounted for.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "3",
+    "sub": null,
+    "description": "By a principal against his agent for movable property received by the latter and not accounted for.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the account is, during the continuance of the agency, demanded and refused or, where no such demand is made, when the agency terminates.",
+    "plain_note": "A principal asking an agent to hand over movable property the agent received and has not accounted for."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 4,
+  "division": "suits",
+  "part": "Suits relating to accounts",
+  "description": "Other suits by principals against agents for neglect or misconduct.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "4",
+    "sub": null,
+    "description": "Other suits by principals against agents for neglect or misconduct.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the neglect or misconduct becomes known to the plaintiff.",
+    "plain_note": "Other claims by a principal that an agent was negligent or behaved wrongly."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 5,
+  "division": "suits",
+  "part": "Suits relating to accounts",
+  "description": "For an account and a share of the profits of a dissolved partnership.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "5",
+    "sub": null,
+    "description": "For an account and a share of the profits of a dissolved partnership.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the dissolution.",
+    "plain_note": "Asking for accounts and your share of profit after a partnership has been dissolved."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 6,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For a seaman's wages",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "6",
+    "sub": null,
+    "description": "For a seaman's wages",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The end of the voyage during which the wages are earned.",
+    "plain_note": "A sailor claiming wages for a voyage."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 7,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For wages in the case of any other person.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "7",
+    "sub": null,
+    "description": "For wages in the case of any other person.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the wages accrue due.",
+    "plain_note": "Unpaid wages of anyone other than a seaman."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 8,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For the price of food or drink sold by the keeper of a hotel, tavern or lodging-house.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "8",
+    "sub": null,
+    "description": "For the price of food or drink sold by the keeper of a hotel, tavern or lodging-house.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the food or drink is delivered.",
+    "plain_note": "A hotel, tavern or lodging keeper claiming for food or drink supplied."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 9,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For the price of lodging.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "9",
+    "sub": null,
+    "description": "For the price of lodging.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the price becomes payable.",
+    "plain_note": "Claiming the charge for lodging."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 10,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "Against a carrier for compensation for losing or injuring goods.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "10",
+    "sub": null,
+    "description": "Against a carrier for compensation for losing or injuring goods.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the loss or injury occurs.",
+    "plain_note": "Claiming from a carrier for goods lost or damaged."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 11,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "Against a carrier for compensation for non-delivery of, or delay in delivering, goods.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "11",
+    "sub": null,
+    "description": "Against a carrier for compensation for non-delivery of, or delay in delivering, goods.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the goods ought to be delivered.",
+    "plain_note": "Claiming from a carrier for goods delivered late or not at all."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 12,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For the hire of animals, vehicles, boats or household furniture.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "12",
+    "sub": null,
+    "description": "For the hire of animals, vehicles, boats or household furniture.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the hire becomes payable.",
+    "plain_note": "Claiming hire charges for animals, vehicles, boats or furniture."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 13,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For the balance of money advanced in payment of goods to be delivered.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "13",
+    "sub": null,
+    "description": "For the balance of money advanced in payment of goods to be delivered.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the goods ought to be delivered.",
+    "plain_note": "Recovering an advance paid for goods that were to be delivered."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 14,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For the price of goods sold and delivered where no fixed period of credit is agreed upon.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "14",
+    "sub": null,
+    "description": "For the price of goods sold and delivered where no fixed period of credit is agreed upon.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the delivery of the goods.",
+    "plain_note": "Price of goods delivered when no credit period was agreed."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 15,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For the price of goods sold and delivered to be paid for after the expiry of a fixed period of credit.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "15",
+    "sub": null,
+    "description": "For the price of goods sold and delivered to be paid for after the expiry of a fixed period of credit.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the period of credit expires.",
+    "plain_note": "Price of goods delivered on a fixed credit period."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 12
+  }
+ },
+ {
+  "article": 16,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For the price of goods sold and delivered to be paid for by a bill of exchange, no such bill being given.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "16",
+    "sub": null,
+    "description": "For the price of goods sold and delivered to be paid for by a bill of exchange, no such bill being given.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the period of the proposed bill elapses.",
+    "plain_note": "Price of goods that were to be paid by a bill of exchange that was never given."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 17,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For the price of trees or growing crops sold by the plaintiff to the defendant where no fixed period of credit is agreed upon.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "17",
+    "sub": null,
+    "description": "For the price of trees or growing crops sold by the plaintiff to the defendant where no fixed period of credit is agreed upon.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the sale.",
+    "plain_note": "Price of trees or standing crops sold without an agreed credit period."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 18,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For the price of work done by the plaintiff for the defendant at his request, where no time has been fixed for payment.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "18",
+    "sub": null,
+    "description": "For the price of work done by the plaintiff for the defendant at his request, where no time has been fixed for payment.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the work is done.",
+    "plain_note": "Payment for work done on request when no payment date was fixed."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 19,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For money payable for money lent.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "19",
+    "sub": null,
+    "description": "For money payable for money lent.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the loan is made.",
+    "plain_note": "Recovering money that was lent."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 20,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "Like suit when the lender has given a cheque for the money.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "20",
+    "sub": null,
+    "description": "Like suit when the lender has given a cheque for the money.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the cheque is paid.",
+    "plain_note": "Recovering a loan that was given by cheque."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 21,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For money lent under an agreement that it shall be payable on demand.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "21",
+    "sub": null,
+    "description": "For money lent under an agreement that it shall be payable on demand.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the loan is made.",
+    "plain_note": "Recovering a loan agreed to be repayable on demand. Note that the count starts with the loan, not the demand."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 22,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For money deposited under an agreement that it shall be payable on demand, including money of a customer in the hands of his banker so payable.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "22",
+    "sub": null,
+    "description": "For money deposited under an agreement that it shall be payable on demand, including money of a customer in the hands of his banker so payable.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the demand is made.",
+    "plain_note": "Recovering a deposit repayable on demand, including a bank balance. The count starts with the demand."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 23,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For money payable to the plaintiff for money paid for the defendant.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "23",
+    "sub": null,
+    "description": "For money payable to the plaintiff for money paid for the defendant.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the money is paid.",
+    "plain_note": "Recovering money you paid on behalf of the other person."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 24,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For money payable by the defendant to the plaintiff for money received by the defendant, for the plaintiff's use.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "24",
+    "sub": null,
+    "description": "For money payable by the defendant to the plaintiff for money received by the defendant, for the plaintiff's use.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the money is received.",
+    "plain_note": "Recovering money the other person received that was meant for your use."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 25,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For money payable for interest upon money due from the defendant to the plaintiff.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "25",
+    "sub": null,
+    "description": "For money payable for interest upon money due from the defendant to the plaintiff.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the interest becomes due.",
+    "plain_note": "Claiming interest on money owed."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 26,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For money payable to the plaintiff for money found to be due from the defendant to the plaintiff on accounts stated between them.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "26",
+    "sub": null,
+    "description": "For money payable to the plaintiff for money found to be due from the defendant to the plaintiff on accounts stated between them.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the accounts are stated in writing signed by the defendant or his agent duly authorised in this behalf, unless where the debt is, by a simultaneous agreement in writing signed as aforesaid, made payable at a future time, and then when that time arrives.",
+    "plain_note": "Claiming a balance both sides settled and the debtor signed as due."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 27,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For compensation for breach of a promise to do anything at a specified time, or upon the happening of a specified contingency.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "27",
+    "sub": null,
+    "description": "For compensation for breach of a promise to do anything at a specified time, or upon the happening of a specified contingency.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the time specified arrives or the contingency happens.",
+    "plain_note": "Damages for breaking a promise tied to a set time or a set event."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 28,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a single bond, where a day is specified for payment.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "28",
+    "sub": null,
+    "description": "On a single bond, where a day is specified for payment.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The day so specified.",
+    "plain_note": "Suing on a simple bond that names a payment day."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 29,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a single bond, where no such day is specified.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "29",
+    "sub": null,
+    "description": "On a single bond, where no such day is specified.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of executing the bond.",
+    "plain_note": "Suing on a simple bond that names no payment day."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 30,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a bond subject to a condition.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "30",
+    "sub": null,
+    "description": "On a bond subject to a condition.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the condition is broken.",
+    "plain_note": "Suing on a bond that depends on a condition."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 13
+  }
+ },
+ {
+  "article": 31,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a bill of exchange or promissory note payable at a fixed time after date.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "31",
+    "sub": null,
+    "description": "On a bill of exchange or promissory note payable at a fixed time after date.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the bill or note falls due.",
+    "plain_note": "A bill or note payable a fixed time after its date."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 32,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a bill of exchange payable at sight, or after sight, but not at a fixed time.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "32",
+    "sub": null,
+    "description": "On a bill of exchange payable at sight, or after sight, but not at a fixed time.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the bill is presented.",
+    "plain_note": "A bill payable on or after sight with no fixed time."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 33,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a bill of exchange accepted payable at a particular place.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "33",
+    "sub": null,
+    "description": "On a bill of exchange accepted payable at a particular place.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the bill is presented at that place.",
+    "plain_note": "A bill accepted as payable at a named place."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 34,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a bill of exchange or promissory note payable at a fixed time after sight or after demand.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "34",
+    "sub": null,
+    "description": "On a bill of exchange or promissory note payable at a fixed time after sight or after demand.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the fixed time expires.",
+    "plain_note": "A bill or note payable a fixed time after sight or demand."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 35,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a bill of exchange or promissory note payable on demand and not accompanied by any writing restraining or postponing the right to sue.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "35",
+    "sub": null,
+    "description": "On a bill of exchange or promissory note payable on demand and not accompanied by any writing restraining or postponing the right to sue.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the bill or note.",
+    "plain_note": "A bill or note payable on demand with nothing written to delay the right to sue."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 36,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a promissory note or bond payable by instalments.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "36",
+    "sub": null,
+    "description": "On a promissory note or bond payable by instalments.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The expiration of the first term of payment as to the part then payable; and for the other parts, the expiration of the respective terms of payment.",
+    "plain_note": "A note or bond repayable in instalments; each instalment has its own count."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 37,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a promissory note or bond payable by instalments, which provides that, if default be made in payment of one or more instalments, the whole shall be due.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "37",
+    "sub": null,
+    "description": "On a promissory note or bond payable by instalments, which provides that, if default be made in payment of one or more instalments, the whole shall be due.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the default is made, unless where the payee or obligee waives the benefit of the provision and then when fresh default is made in respect of which there is no such waiver.",
+    "plain_note": "An instalment note or bond where one default makes the whole amount due."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 38,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a promissory note given by the maker to a third person to be delivered to the payee after a certain event should happen.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "38",
+    "sub": null,
+    "description": "On a promissory note given by the maker to a third person to be delivered to the payee after a certain event should happen.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the delivery to the payee.",
+    "plain_note": "A note left with a third person to hand to the payee after an event."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 39,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "On a dishonoured foreign bill where protest has been made and notice given.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "39",
+    "sub": null,
+    "description": "On a dishonoured foreign bill where protest has been made and notice given.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the notice is given.",
+    "plain_note": "A dishonoured foreign bill after protest and notice."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 40,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "By the payee against the drawer of a bill of exchange, which has been dishonoured by non-acceptance.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "40",
+    "sub": null,
+    "description": "By the payee against the drawer of a bill of exchange, which has been dishonoured by non-acceptance.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the refusal to accept.",
+    "plain_note": "The payee suing the drawer because the bill was refused acceptance."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 41,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "By the acceptor of an accommodation-bill against the drawer.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "41",
+    "sub": null,
+    "description": "By the acceptor of an accommodation-bill against the drawer.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the acceptor pays the amount of the bill.",
+    "plain_note": "Someone who accepted a bill only as a favour recovering from the drawer."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 42,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "By a surety against the principal debtor.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "42",
+    "sub": null,
+    "description": "By a surety against the principal debtor.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the surety pays the creditor.",
+    "plain_note": "A guarantor recovering from the borrower after paying."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 43,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "By a surety against a co-surety.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "43",
+    "sub": null,
+    "description": "By a surety against a co-surety.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the surety pays anything in excess of his own share.",
+    "plain_note": "A guarantor recovering from a fellow guarantor after paying more than their share."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 44,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "(a) On a policy of insurance when the sum insured is payable after proof of the death has been given to or received by the insurers. (b) On a policy of insurance when the sum insured is payable after proof of the loss has been given to or received by the insurers.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "44(a)",
+    "sub": "a",
+    "description": "On a policy of insurance when the sum insured is payable after proof of the death has been given to or received by the insurers.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the death of the deceased, or where the claim on the policy is denied, either partly or wholly, the date of such denial.",
+    "plain_note": "Claiming life insurance money."
+   },
+   {
+    "ref": "44(b)",
+    "sub": "b",
+    "description": "On a policy of insurance when the sum insured is payable after proof of the loss has been given to or received by the insurers.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the occurrence causing the loss, or where the claim on the policy is denied, either partly or wholly, the date of such denial.",
+    "plain_note": "Claiming insurance money for a loss."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 14
+  }
+ },
+ {
+  "article": 45,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "By the assured to recover premia paid under a policy voidable at the election of the insurers.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "45",
+    "sub": null,
+    "description": "By the assured to recover premia paid under a policy voidable at the election of the insurers.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the insurers elect to avoid the policy.",
+    "plain_note": "Getting back premiums on a policy the insurer is entitled to cancel."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 15
+  }
+ },
+ {
+  "article": 46,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "Under the Indian Succession Act, 1925 (39 of 1925), section 360 or section 361, to compel a refund by a person to whom an executor or administrator has paid a legacy or distributed assets.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "46",
+    "sub": null,
+    "description": "Under the Indian Succession Act, 1925 (39 of 1925), section 360 or section 361, to compel a refund by a person to whom an executor or administrator has paid a legacy or distributed assets.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the payment or distribution.",
+    "plain_note": "Making a person refund a legacy or estate assets paid to them by an executor or administrator."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 15
+  }
+ },
+ {
+  "article": 47,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For money paid upon an existing consideration which afterwards fails.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "47",
+    "sub": null,
+    "description": "For money paid upon an existing consideration which afterwards fails.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the failure.",
+    "plain_note": "Getting back money paid for something that later failed."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 15
+  }
+ },
+ {
+  "article": 48,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For contribution by a party who has paid the whole or more than his share of the amount due under a joint decree, or by a sharer in a joint estate who has paid the whole or more than his share of the amount of revenue due from himself and his co-sharers.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "48",
+    "sub": null,
+    "description": "For contribution by a party who has paid the whole or more than his share of the amount due under a joint decree, or by a sharer in a joint estate who has paid the whole or more than his share of the amount of revenue due from himself and his co-sharers.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the payment in excess of the plaintiff's own share.",
+    "plain_note": "Recovering shares from co-debtors or co-sharers after paying more than your own part."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 15
+  }
+ },
+ {
+  "article": 49,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "By a co-trustee to enforce against the estate of a deceased trustee a claim for contribution.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "49",
+    "sub": null,
+    "description": "By a co-trustee to enforce against the estate of a deceased trustee a claim for contribution.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the right to contribution accrues.",
+    "plain_note": "A co-trustee claiming contribution from a dead trustee's estate."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 15
+  }
+ },
+ {
+  "article": 50,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "By the manager of a joint estate of an undivided family for contribution, in respect of a payment made by him on account of the estate.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "50",
+    "sub": null,
+    "description": "By the manager of a joint estate of an undivided family for contribution, in respect of a payment made by him on account of the estate.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the payment.",
+    "plain_note": "A family estate manager recovering shares of a payment made for the estate."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 15
+  }
+ },
+ {
+  "article": 51,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For the profits of immovable property belonging to the plaintiff which have been wrongfully received by the defendant.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "51",
+    "sub": null,
+    "description": "For the profits of immovable property belonging to the plaintiff which have been wrongfully received by the defendant.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the profits are received.",
+    "plain_note": "Claiming profits of your land or building that someone else wrongly collected."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 15
+  }
+ },
+ {
+  "article": 52,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For arrears of rent.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "52",
+    "sub": null,
+    "description": "For arrears of rent.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the arrears become due.",
+    "plain_note": "Recovering unpaid rent."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 15
+  }
+ },
+ {
+  "article": 53,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "By a vendor of immovable property for personal payment of unpaid purchase-money.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "53",
+    "sub": null,
+    "description": "By a vendor of immovable property for personal payment of unpaid purchase-money.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The time fixed for completing the sale, or (where the title is accepted after the time fixed for completion) the date of the acceptance.",
+    "plain_note": "A seller of land or a building claiming the unpaid price from the buyer personally."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 15
+  }
+ },
+ {
+  "article": 54,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For specific performance of a contract.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "54",
+    "sub": null,
+    "description": "For specific performance of a contract.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date fixed for the performance, or, if no such date is fixed, when the plaintiff has notice that performance is refused.",
+    "plain_note": "Asking a court to make the other side carry out a contract. The count starts on the agreed date, or if none, when you learn they refuse."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 15
+  }
+ },
+ {
+  "article": 55,
+  "division": "suits",
+  "part": "Suits relating to contracts",
+  "description": "For compensation for the breach of any contract, express or implied not herein specially provided for.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "55",
+    "sub": null,
+    "description": "For compensation for the breach of any contract, express or implied not herein specially provided for.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the contract is broken or (where there are successive breaches) when the breach in respect of which the suit is instituted occurs or (where the breach is continuing) when it ceases.",
+    "plain_note": "Damages for breach of a contract not covered by a more specific article."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 15
+  }
+ },
+ {
+  "article": 56,
+  "division": "suits",
+  "part": "Suits relating to declarations",
+  "description": "To declare the forgery of an instrument issued or registered.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "56",
+    "sub": null,
+    "description": "To declare the forgery of an instrument issued or registered.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the issue or registration becomes known to the plaintiff.",
+    "plain_note": "Asking a court to declare a document forged."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 16
+  }
+ },
+ {
+  "article": 57,
+  "division": "suits",
+  "part": "Suits relating to declarations",
+  "description": "To obtain a declaration that an alleged adoption is invalid, or never, in fact, took place.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "57",
+    "sub": null,
+    "description": "To obtain a declaration that an alleged adoption is invalid, or never, in fact, took place.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the alleged adoption becomes known to the plaintiff.",
+    "plain_note": "Asking a court to declare that an adoption is invalid or never happened."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 16
+  }
+ },
+ {
+  "article": 58,
+  "division": "suits",
+  "part": "Suits relating to declarations",
+  "description": "To obtain any other declaration.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "58",
+    "sub": null,
+    "description": "To obtain any other declaration.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the right to sue first accrues.",
+    "plain_note": "Any other request for a declaration. The count starts when the right to sue first arises."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 16
+  }
+ },
+ {
+  "article": 59,
+  "division": "suits",
+  "part": "Suits relating to decrees and instruments",
+  "description": "To cancel or set aside an instrument or decree or for the rescission of a contract.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "59",
+    "sub": null,
+    "description": "To cancel or set aside an instrument or decree or for the rescission of a contract.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the facts entitling the plaintiff to have the instrument or decree cancelled or set aside or the contract rescinded first become known to him.",
+    "plain_note": "Cancelling a document or decree, or rescinding a contract."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 16
+  }
+ },
+ {
+  "article": 60,
+  "division": "suits",
+  "part": "Suits relating to decrees and instruments",
+  "description": "To set aside a transfer of property made by the guardian of a ward—",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "60(a)",
+    "sub": "a",
+    "description": "by the ward who has attained majority;",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the ward attains majority.",
+    "plain_note": "A former minor challenging a property transfer made by the guardian."
+   },
+   {
+    "ref": "60(b)(i)",
+    "sub": "b.i",
+    "description": "by the ward's legal representative— when the ward dies within three years from the date of attaining majority.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the ward attains majority.",
+    "plain_note": "The legal representative challenging it when the ward died within three years of becoming an adult."
+   },
+   {
+    "ref": "60(b)(ii)",
+    "sub": "b.ii",
+    "description": "by the ward's legal representative— when the ward dies before attaining majority.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the ward dies.",
+    "plain_note": "The legal representative challenging it when the ward died before becoming an adult."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 16
+  }
+ },
+ {
+  "article": 61,
+  "division": "suits",
+  "part": "Suits relating to immovable property",
+  "description": "By a mortgagor—",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "61(a)",
+    "sub": "a",
+    "description": "to redeem or recover possession of immovable property mortgaged;",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "years",
+     "text": "Thirty years"
+    },
+    "time_begins": "When the right to redeem or to recover possession accrues.",
+    "plain_note": "A borrower redeeming mortgaged property or getting possession back."
+   },
+   {
+    "ref": "61(b)",
+    "sub": "b",
+    "description": "to recover possession of immovable property mortgaged and afterwards transferred by the mortgagee for a valuable consideration;",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the transfer becomes known to the plaintiff.",
+    "plain_note": "A borrower recovering mortgaged property the lender passed on to a buyer."
+   },
+   {
+    "ref": "61(c)",
+    "sub": "c",
+    "description": "to recover surplus collections received by the mortgagee after the mortgage has been satisfied.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the mortgagor re-enters on the mortgaged property.",
+    "plain_note": "A borrower claiming money the lender collected beyond what was owed."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 16
+  }
+ },
+ {
+  "article": 62,
+  "division": "suits",
+  "part": "Suits relating to immovable property",
+  "description": "To enforce payment of money secured by a mortgage or otherwise charged upon immovable property.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "62",
+    "sub": null,
+    "description": "To enforce payment of money secured by a mortgage or otherwise charged upon immovable property.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the money sued for becomes due.",
+    "plain_note": "Enforcing payment of money secured on land or a building."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 16
+  }
+ },
+ {
+  "article": 63,
+  "division": "suits",
+  "part": "Suits relating to immovable property",
+  "description": "By a mortgagee—",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "63(a)",
+    "sub": "a",
+    "description": "for foreclosure;",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "years",
+     "text": "Thirty years"
+    },
+    "time_begins": "When the money secured by the mortgage becomes due.",
+    "plain_note": "A lender asking for foreclosure of a mortgage."
+   },
+   {
+    "ref": "63(b)",
+    "sub": "b",
+    "description": "for possession of immovable property mortgaged.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the mortgagee becomes entitled to possession.",
+    "plain_note": "A lender asking for possession of the mortgaged property."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 16
+  }
+ },
+ {
+  "article": 64,
+  "division": "suits",
+  "part": "Suits relating to immovable property",
+  "description": "For possession of immovable property based on previous possession and not on title, when the plaintiff while in possession of the property has been dispossessed.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "64",
+    "sub": null,
+    "description": "For possession of immovable property based on previous possession and not on title, when the plaintiff while in possession of the property has been dispossessed.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "The date of dispossession.",
+    "plain_note": "Getting back land or a building you possessed and were put out of, without relying on ownership."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 17
+  }
+ },
+ {
+  "article": 65,
+  "division": "suits",
+  "part": "Suits relating to immovable property",
+  "description": "For possession of immovable property or any interest therein based on title.",
+  "explanation": "For the purposes of this article— (a) where the suit is by a remainderman, a reversioner (other than a landlord) or a devisee, the possession of the defendant shall be deemed to become adverse only when the estate of the remainderman, reversioner or devisee, as the case may be, falls into possession; (b) where the suit is by a Hindu or Muslim entitled to the possession of immovable property on the death of a Hindu or Muslim female, the possession of the defendant shall be deemed to become adverse only when the female dies; (c) where the suit is by a purchaser at a sale in execution of a decree when the judgment-debtor was out of possession at the date of the sale, the purchaser shall be deemed to be a representative of the judgment-debtor who was out of possession.",
+  "entries": [
+   {
+    "ref": "65",
+    "sub": null,
+    "description": "For possession of immovable property or any interest therein based on title.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the possession of the defendant becomes adverse to the plaintiff.",
+    "plain_note": "Getting possession of land or a building on the strength of ownership. The count starts when the other side's possession becomes hostile to you."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 17
+  }
+ },
+ {
+  "article": 66,
+  "division": "suits",
+  "part": "Suits relating to immovable property",
+  "description": "For possession of immovable property when the plaintiff has become entitled to possession by reason of any forfeiture or breach of condition.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "66",
+    "sub": null,
+    "description": "For possession of immovable property when the plaintiff has become entitled to possession by reason of any forfeiture or breach of condition.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the forfeiture is incurred or the condition is broken.",
+    "plain_note": "Taking possession because the other side forfeited their right or broke a condition."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 17
+  }
+ },
+ {
+  "article": 67,
+  "division": "suits",
+  "part": "Suits relating to immovable property",
+  "description": "By a landlord to recover possession from a tenant.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "67",
+    "sub": null,
+    "description": "By a landlord to recover possession from a tenant.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the tenancy is determined.",
+    "plain_note": "A landlord recovering the premises after the tenancy ends."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 17
+  }
+ },
+ {
+  "article": 68,
+  "division": "suits",
+  "part": "Suits relating to movable property",
+  "description": "For specific movable property lost, or acquired by theft, or dishonest misappropriation or conversion.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "68",
+    "sub": null,
+    "description": "For specific movable property lost, or acquired by theft, or dishonest misappropriation or conversion.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the person having the right to the possession of the property first learns in whose possession it is.",
+    "plain_note": "Getting back a particular movable item that was lost, stolen or misappropriated."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 17
+  }
+ },
+ {
+  "article": 69,
+  "division": "suits",
+  "part": "Suits relating to movable property",
+  "description": "For other specific movable property.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "69",
+    "sub": null,
+    "description": "For other specific movable property.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the property is wrongfully taken.",
+    "plain_note": "Getting back any other particular movable item wrongly taken."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 17
+  }
+ },
+ {
+  "article": 70,
+  "division": "suits",
+  "part": "Suits relating to movable property",
+  "description": "To recover movable property deposited or pawned from a depositary or pawnee.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "70",
+    "sub": null,
+    "description": "To recover movable property deposited or pawned from a depositary or pawnee.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of refusal after demand.",
+    "plain_note": "Getting back an item deposited or pledged, after the holder refuses."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 17
+  }
+ },
+ {
+  "article": 71,
+  "division": "suits",
+  "part": "Suits relating to movable property",
+  "description": "To recover movable property deposited or pawned, and afterwards bought from the depository or pawnee for a valuable consideration.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "71",
+    "sub": null,
+    "description": "To recover movable property deposited or pawned, and afterwards bought from the depository or pawnee for a valuable consideration.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the sale becomes known to the plaintiff.",
+    "plain_note": "Getting back a deposited or pledged item that the holder sold on."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 72,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for doing or for omitting to do an act alleged to be in pursuance of any enactment in force for the time being in the territories to which this Act extends.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "72",
+    "sub": null,
+    "description": "For compensation for doing or for omitting to do an act alleged to be in pursuance of any enactment in force for the time being in the territories to which this Act extends.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "When the act or omission takes place.",
+    "plain_note": "Damages for something done or not done in claimed exercise of a law."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 73,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for false imprisonment.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "73",
+    "sub": null,
+    "description": "For compensation for false imprisonment.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "When the imprisonment ends.",
+    "plain_note": "Damages for wrongful imprisonment."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 74,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for a malicious prosecution.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "74",
+    "sub": null,
+    "description": "For compensation for a malicious prosecution.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "When the plaintiff is acquitted or the prosecution is otherwise terminated.",
+    "plain_note": "Damages for a prosecution brought with malice."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 75,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for libel.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "75",
+    "sub": null,
+    "description": "For compensation for libel.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "When the libel is published.",
+    "plain_note": "Damages for written or published defamation."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 76,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for slander.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "76",
+    "sub": null,
+    "description": "For compensation for slander.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "When the words are spoken, or, if the words are not actionable in themselves, when the special damage complained of results.",
+    "plain_note": "Damages for spoken defamation."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 77,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for loss of service occasioned by the seduction of the plaintiff's servant or daughter.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "77",
+    "sub": null,
+    "description": "For compensation for loss of service occasioned by the seduction of the plaintiff's servant or daughter.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "When the loss occurs.",
+    "plain_note": "Damages for loss of service through the seduction of a servant or daughter."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 78,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for inducing a person to break a contract with the plaintiff.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "78",
+    "sub": null,
+    "description": "For compensation for inducing a person to break a contract with the plaintiff.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "The date of the breach.",
+    "plain_note": "Damages against someone who got another person to break a contract with you."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 79,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for an illegal, irregular or excessive distress.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "79",
+    "sub": null,
+    "description": "For compensation for an illegal, irregular or excessive distress.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "The date of the distress.",
+    "plain_note": "Damages for an unlawful or excessive seizure of goods for dues."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 80,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for wrongful seizure of movable property under legal process.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "80",
+    "sub": null,
+    "description": "For compensation for wrongful seizure of movable property under legal process.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "The date of the seizure.",
+    "plain_note": "Damages for wrongful seizure of movable property under court process."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 81,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "By executors, administrators or representatives under the Legal Representatives' Suits Act, 1855 (12 of 1855).",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "81",
+    "sub": null,
+    "description": "By executors, administrators or representatives under the Legal Representatives' Suits Act, 1855 (12 of 1855).",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "The date of the death of the person wronged.",
+    "plain_note": "Suit by executors or representatives under the Legal Representatives' Suits Act, 1855."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 82,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "By executors, administrators or representatives under the Indian Fatal Accidents Act, 1855 (13 of 1855).",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "82",
+    "sub": null,
+    "description": "By executors, administrators or representatives under the Indian Fatal Accidents Act, 1855 (13 of 1855).",
+    "proviso": null,
+    "period": {
+     "value": 2,
+     "unit": "years",
+     "text": "Two years"
+    },
+    "time_begins": "The date of the death of the person killed.",
+    "plain_note": "Suit by representatives under the Fatal Accidents Act, 1855."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 83,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "Under the Legal Representatives' Suits Act, 1855 (12 of 1855), against an executor, an administrator or any other representative.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "83",
+    "sub": null,
+    "description": "Under the Legal Representatives' Suits Act, 1855 (12 of 1855), against an executor, an administrator or any other representative.",
+    "proviso": null,
+    "period": {
+     "value": 2,
+     "unit": "years",
+     "text": "Two years"
+    },
+    "time_begins": "When the wrong complained of is done.",
+    "plain_note": "Suit against executors or representatives under the Legal Representatives' Suits Act, 1855."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 84,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "Against one who, having a right to use property for specific purposes, perverts it to other purposes.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "84",
+    "sub": null,
+    "description": "Against one who, having a right to use property for specific purposes, perverts it to other purposes.",
+    "proviso": null,
+    "period": {
+     "value": 2,
+     "unit": "years",
+     "text": "Two years"
+    },
+    "time_begins": "When the perversion first becomes known to the person injured thereby.",
+    "plain_note": "Against a person who had a limited right to use property and turned it to another use."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 18
+  }
+ },
+ {
+  "article": 85,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for obstructing a way or a water-course.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "85",
+    "sub": null,
+    "description": "For compensation for obstructing a way or a water-course.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the obstruction.",
+    "plain_note": "Damages for blocking a right of way or a water-course."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 86,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for diverting a water-course.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "86",
+    "sub": null,
+    "description": "For compensation for diverting a water-course.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the diversion.",
+    "plain_note": "Damages for diverting a water-course."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 87,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for trespass upon immovable property.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "87",
+    "sub": null,
+    "description": "For compensation for trespass upon immovable property.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the trespass.",
+    "plain_note": "Damages for trespass on land or a building."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 88,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for infringing copyright or any other exclusive privilege.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "88",
+    "sub": null,
+    "description": "For compensation for infringing copyright or any other exclusive privilege.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the infringement.",
+    "plain_note": "Damages for infringing copyright or another exclusive right."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 89,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "To restrain waste.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "89",
+    "sub": null,
+    "description": "To restrain waste.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the waste begins.",
+    "plain_note": "Stopping damage or waste being done to property."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 90,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation for injury caused by an injunction wrongfully obtained.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "90",
+    "sub": null,
+    "description": "For compensation for injury caused by an injunction wrongfully obtained.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the injunction ceases.",
+    "plain_note": "Damages for harm caused by a court injunction that was wrongly obtained."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 91,
+  "division": "suits",
+  "part": "Suits relating to tort",
+  "description": "For compensation,—",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "91(a)",
+    "sub": "a",
+    "description": "for wrongfully taking or detaining any specific movable property lost, or acquired by theft, or dishonest misappropriation, or conversion;",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the person having the right to the possession of the property first learns in whose possession it is.",
+    "plain_note": "Damages for wrongly taking or keeping an item that was lost, stolen or misappropriated."
+   },
+   {
+    "ref": "91(b)",
+    "sub": "b",
+    "description": "for wrongfully taking or injuring or wrongfully detaining any other specific movable property.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the property is wrongfully taken or injured, or when the detainer's possession becomes unlawful.",
+    "plain_note": "Damages for wrongly taking, damaging or keeping any other movable item."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 92,
+  "division": "suits",
+  "part": "Suits relating to trusts and trust property",
+  "description": "To recover possession of immovable property conveyed or bequeathed in trust and afterwards transferred by the trustee for a valuable consideration.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "92",
+    "sub": null,
+    "description": "To recover possession of immovable property conveyed or bequeathed in trust and afterwards transferred by the trustee for a valuable consideration.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the transfer becomes known to the plaintiff.",
+    "plain_note": "Recovering trust land or buildings the trustee passed on for payment."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 93,
+  "division": "suits",
+  "part": "Suits relating to trusts and trust property",
+  "description": "To recover possession of movable property conveyed or bequeathed in trust and afterwards transferred by the trustee for a valuable consideration.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "93",
+    "sub": null,
+    "description": "To recover possession of movable property conveyed or bequeathed in trust and afterwards transferred by the trustee for a valuable consideration.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the transfer becomes known to the plaintiff.",
+    "plain_note": "Recovering trust movables the trustee passed on for payment."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 94,
+  "division": "suits",
+  "part": "Suits relating to trusts and trust property",
+  "description": "To set aside a transfer of immovable property comprised in a Hindu, Muslim or Buddhist religious or charitable endowment, made by a manager thereof for a valuable consideration.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "94",
+    "sub": null,
+    "description": "To set aside a transfer of immovable property comprised in a Hindu, Muslim or Buddhist religious or charitable endowment, made by a manager thereof for a valuable consideration.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the transfer becomes known to the plaintiff.",
+    "plain_note": "Undoing a manager's sale of land belonging to a religious or charitable endowment."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 95,
+  "division": "suits",
+  "part": "Suits relating to trusts and trust property",
+  "description": "To set aside a transfer of movable property comprised in a Hindu, Muslim or Buddhist religious or charitable endowment, made by a manager thereof for a valuable consideration.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "95",
+    "sub": null,
+    "description": "To set aside a transfer of movable property comprised in a Hindu, Muslim or Buddhist religious or charitable endowment, made by a manager thereof for a valuable consideration.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the transfer becomes known to the plaintiff.",
+    "plain_note": "Undoing a manager's sale of movables belonging to a religious or charitable endowment."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 96,
+  "division": "suits",
+  "part": "Suits relating to trusts and trust property",
+  "description": "By the manager of Hindu, Muslim or Buddhist religious or charitable endowment to recover possession of movable or immovable properly comprised in the endowment which has been transferred by a previous manager for a valuable consideration.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "96",
+    "sub": null,
+    "description": "By the manager of Hindu, Muslim or Buddhist religious or charitable endowment to recover possession of movable or immovable properly comprised in the endowment which has been transferred by a previous manager for a valuable consideration.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "The date of death, resignation or removal of the transferor or the date of appointment of the plaintiff as manager of the endowment, whichever is later.",
+    "plain_note": "The present manager of an endowment recovering property a previous manager transferred."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 19
+  }
+ },
+ {
+  "article": 97,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "To enforce a right of pre-emption whether the right is founded on law or general usage or on special contract.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "97",
+    "sub": null,
+    "description": "To enforce a right of pre-emption whether the right is founded on law or general usage or on special contract.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "When the purchaser take under the sale sought to be impeached, physical possession of the whole or part of the property sold, or, where the subject matter of the sale does not admit of physical possession of the whole or part of the property, when the instrument of sale is registered.",
+    "plain_note": "Enforcing a right to buy before others (pre-emption)."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 20
+  }
+ },
+ {
+  "article": 98,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "By a person against whom an order referred to in rule 63 or in rule 103 of Order XXI of the Code of Civil Procedure, 1908 (5 of 1908), or an order under section 28 of the Presidency Small Cause Courts Act, 1882 (15 of 1882), has been made, to establish the right which he claims to the property comprised in the order.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "98",
+    "sub": null,
+    "description": "By a person against whom an order referred to in rule 63 or in rule 103 of Order XXI of the Code of Civil Procedure, 1908 (5 of 1908), or an order under section 28 of the Presidency Small Cause Courts Act, 1882 (15 of 1882), has been made, to establish the right which he claims to the property comprised in the order.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "The date of the final order.",
+    "plain_note": "A person who lost an objection in execution proceedings suing to establish their right to the property."
+   }
+  ],
+  "amendments": [
+   "Subs. by Act 52 of 1964, s. 3 and the Second Schedule, for \"an order under rule 63 or rule 103,\" (w.e.f. 29-12-1964)."
+  ],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 20
+  }
+ },
+ {
+  "article": 99,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "To set aside a sale by a civil or revenue court or a sale for arrears of Government revenue or for any demand recoverable as such arrears.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "99",
+    "sub": null,
+    "description": "To set aside a sale by a civil or revenue court or a sale for arrears of Government revenue or for any demand recoverable as such arrears.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "When the sale is confirmed or would otherwise have become final and conclusive had no such suit been brought.",
+    "plain_note": "Setting aside a court, revenue or arrears sale."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 20
+  }
+ },
+ {
+  "article": 100,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "To alter or set aside any decision or order of a civil court in any proceeding other than a suit or any act or order of an officer of Government in his official capacity.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "100",
+    "sub": null,
+    "description": "To alter or set aside any decision or order of a civil court in any proceeding other than a suit or any act or order of an officer of Government in his official capacity.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "The date of the final decision or order by the court or the date of the act or order of the officer, as the case may be.",
+    "plain_note": "Changing or setting aside a civil court decision outside a suit, or an official act of a government officer."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 20
+  }
+ },
+ {
+  "article": 101,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "Upon a judgment, including a foreign judgment, or a recognisance.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "101",
+    "sub": null,
+    "description": "Upon a judgment, including a foreign judgment, or a recognisance.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the judgment or recognisance.",
+    "plain_note": "Suing on an earlier judgment, including a foreign one, or a recognisance."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 20
+  }
+ },
+ {
+  "article": 102,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "For property which the plaintiff has conveyed while insane.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "102",
+    "sub": null,
+    "description": "For property which the plaintiff has conveyed while insane.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the plaintiff is restored to sanity and has knowledge of the conveyance.",
+    "plain_note": "Getting back property transferred while the person was of unsound mind."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 20
+  }
+ },
+ {
+  "article": 103,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "To make good out of the general estate of a deceased trustee the loss occasioned by a breach of trust.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "103",
+    "sub": null,
+    "description": "To make good out of the general estate of a deceased trustee the loss occasioned by a breach of trust.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the trustee's death or if the loss has not then resulted, the date of the loss.",
+    "plain_note": "Recovering from a dead trustee's estate a loss caused by breach of trust."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 20
+  }
+ },
+ {
+  "article": 104,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "To establish a periodically recurring right.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "104",
+    "sub": null,
+    "description": "To establish a periodically recurring right.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the plaintiff is first refused the enjoyment of the right.",
+    "plain_note": "Establishing a right that recurs from time to time."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 20
+  }
+ },
+ {
+  "article": 105,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "By a Hindu for arrears of maintenance.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "105",
+    "sub": null,
+    "description": "By a Hindu for arrears of maintenance.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the arrears are payable.",
+    "plain_note": "A Hindu claiming unpaid maintenance."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 20
+  }
+ },
+ {
+  "article": 106,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "For a legacy or for a share of a residur bequeathed by a testator or for a distributive share of the property of an intestate against an executor or an administrator or some other person legally charged with the duty of distributing the estate.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "106",
+    "sub": null,
+    "description": "For a legacy or for a share of a residur bequeathed by a testator or for a distributive share of the property of an intestate against an executor or an administrator or some other person legally charged with the duty of distributing the estate.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the legacy or share becomes payable or deliverable.",
+    "plain_note": "Claiming a legacy, or a share of an estate, from the executor or administrator."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 20
+  }
+ },
+ {
+  "article": 107,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "For possession of a hereditary office.",
+  "explanation": "A hereditary office is possessed when the properties thereof are usually received, or (if there are no properties) when the duties thereof are usually performed.",
+  "entries": [
+   {
+    "ref": "107",
+    "sub": null,
+    "description": "For possession of a hereditary office.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the defendant takes possession of the office adversely to the plaintiff.",
+    "plain_note": "Claiming possession of a hereditary office."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 21
+  }
+ },
+ {
+  "article": 108,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "Suit during the life of a Hindu or Muslim female by a Hindu or Muslim who, if the female died at the date of instituting the suit, would be entitled to the possession of land, to have an alienation of such land made by the female declared to be void except for her life or until her re-marriage.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "108",
+    "sub": null,
+    "description": "Suit during the life of a Hindu or Muslim female by a Hindu or Muslim who, if the female died at the date of instituting the suit, would be entitled to the possession of land, to have an alienation of such land made by the female declared to be void except for her life or until her re-marriage.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "The date of the alienation.",
+    "plain_note": "Challenging a woman's land alienation during her lifetime, by the person next entitled."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 21
+  }
+ },
+ {
+  "article": 109,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "By a Hindu governed by Mitakshara law to set aside his father's alienation of ancestral property.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "109",
+    "sub": null,
+    "description": "By a Hindu governed by Mitakshara law to set aside his father's alienation of ancestral property.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the alienee takes possession of the property.",
+    "plain_note": "A son or other coparcener challenging a father's sale of ancestral property under Mitakshara law."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 21
+  }
+ },
+ {
+  "article": 110,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "By a person excluded from a joint family property to enforce a right to share therein.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "110",
+    "sub": null,
+    "description": "By a person excluded from a joint family property to enforce a right to share therein.",
+    "proviso": null,
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the exclusion becomes known to the plaintiff.",
+    "plain_note": "A person shut out of joint family property claiming their share."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 21
+  }
+ },
+ {
+  "article": 111,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "By or on behalf of any local authority for possession of any public street or road or any part thereof from which it has been dispossessed or of which it has discontinued the possession.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "111",
+    "sub": null,
+    "description": "By or on behalf of any local authority for possession of any public street or road or any part thereof from which it has been dispossessed or of which it has discontinued the possession.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "years",
+     "text": "Thirty years"
+    },
+    "time_begins": "The date of the dispossession or discontinuance.",
+    "plain_note": "A local authority recovering a public street or road."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 21
+  }
+ },
+ {
+  "article": 112,
+  "division": "suits",
+  "part": "Suits relating to miscellaneous matters",
+  "description": "Any suit (except a suit before the Supreme Court in the exercise of its original jurisdiction) by or on behalf of the Central Government or any State Government, including the Government of the State of Jammu and Kashmir.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "112",
+    "sub": null,
+    "description": "Any suit (except a suit before the Supreme Court in the exercise of its original jurisdiction) by or on behalf of the Central Government or any State Government, including the Government of the State of Jammu and Kashmir.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "years",
+     "text": "Thirty years"
+    },
+    "time_begins": "When the period of limitation would begin to run under this Act against a like suit by a private person.",
+    "plain_note": "Suits by the Central or a State Government. The period is much longer than for private persons."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 21
+  }
+ },
+ {
+  "article": 113,
+  "division": "suits",
+  "part": "Suits for which there is no prescribed period",
+  "description": "Any suit for which no period of limitation is provided elsewhere in this Schedule.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "113",
+    "sub": null,
+    "description": "Any suit for which no period of limitation is provided elsewhere in this Schedule.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the right to sue accrues.",
+    "plain_note": "The fallback for any suit that no other article covers."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 21
+  }
+ },
+ {
+  "article": 114,
+  "division": "appeals",
+  "part": null,
+  "description": "Appeal from an order of acquittal,—",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "114(a)",
+    "sub": "a",
+    "description": "under sub-section (1) or sub-section (2) of section 417 of the Code of Criminal Procedure, 1898 (5 of 1898);",
+    "proviso": null,
+    "period": {
+     "value": 90,
+     "unit": "days",
+     "text": "Ninety days"
+    },
+    "time_begins": "The date of the order appealed from.",
+    "plain_note": "Appeal against an acquittal under section 417(1) or (2) of the old Criminal Procedure Code."
+   },
+   {
+    "ref": "114(b)",
+    "sub": "b",
+    "description": "under sub-section (3) of section 417 of that Code.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of the grant of special leave.",
+    "plain_note": "Appeal against an acquittal under section 417(3) of the old Code, after special leave."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [
+   "This article names the Code of Criminal Procedure, 1898. That Code was replaced by the Code of 1973 and then by the Bharatiya Nagarik Suraksha Sanhita, 2023. Check how the reference applies before relying on it."
+  ],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 21
+  }
+ },
+ {
+  "article": 115,
+  "division": "appeals",
+  "part": null,
+  "description": "Under the Code of Criminal Procedure, 1898 (5 of 1898)—",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "115(a)",
+    "sub": "a",
+    "description": "from a sentence of death passed by a court of session or by a High Court in the exercise of its original criminal jurisdiction;",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of the sentence.",
+    "plain_note": "Appeal against a death sentence."
+   },
+   {
+    "ref": "115(b)(i)",
+    "sub": "b.i",
+    "description": "from any other sentence or any order not being an order of acquittal— to the High Court",
+    "proviso": null,
+    "period": {
+     "value": 60,
+     "unit": "days",
+     "text": "Sixty days"
+    },
+    "time_begins": "The date of the sentence or order.",
+    "plain_note": "Other criminal appeals to a High Court."
+   },
+   {
+    "ref": "115(b)(ii)",
+    "sub": "b.ii",
+    "description": "from any other sentence or any order not being an order of acquittal— to any other court",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of the sentence or order.",
+    "plain_note": "Other criminal appeals to any other court."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [
+   "This article names the Code of Criminal Procedure, 1898. That Code was replaced by the Code of 1973 and then by the Bharatiya Nagarik Suraksha Sanhita, 2023. Check how the reference applies before relying on it."
+  ],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 22
+  }
+ },
+ {
+  "article": 116,
+  "division": "appeals",
+  "part": null,
+  "description": "Under the Code of Civil Procedure, 1908 (5 of 1908)—",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "116(a)",
+    "sub": "a",
+    "description": "to a High Court from any decree or order.",
+    "proviso": null,
+    "period": {
+     "value": 90,
+     "unit": "days",
+     "text": "Ninety days"
+    },
+    "time_begins": "The date of the decree or order.",
+    "plain_note": "A civil appeal to a High Court."
+   },
+   {
+    "ref": "116(b)",
+    "sub": "b",
+    "description": "to any other court from any decree or order.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of the decree or order.",
+    "plain_note": "A civil appeal to a court below the High Court."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 22
+  }
+ },
+ {
+  "article": 117,
+  "division": "appeals",
+  "part": null,
+  "description": "From a decree or order of any High Court to the same Court.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "117",
+    "sub": null,
+    "description": "From a decree or order of any High Court to the same Court.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of the decree or order.",
+    "plain_note": "An appeal within the same High Court, from one bench to another."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 22
+  }
+ },
+ {
+  "article": 118,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "For leave to appear and defend a suit under summary procedure.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "118",
+    "sub": null,
+    "description": "For leave to appear and defend a suit under summary procedure.",
+    "proviso": null,
+    "period": {
+     "value": 10,
+     "unit": "days",
+     "text": "Ten days"
+    },
+    "time_begins": "When the summons is served.",
+    "plain_note": "A defendant in a summary suit asking for permission to defend."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 22
+  }
+ },
+ {
+  "article": 119,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "Under the Arbitration Act, 1940 (10 of 1940),—",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "119(a)",
+    "sub": "a",
+    "description": "for the filing in court of an award;",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of service of the notice of the making of the award;",
+    "plain_note": "Filing an arbitration award in court under the 1940 Act."
+   },
+   {
+    "ref": "119(b)",
+    "sub": "b",
+    "description": "for setting aside an award or getting an award remitted for reconsideration.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of service of the notice of the filing of the award.",
+    "plain_note": "Challenging an award, or asking for it to be sent back, under the 1940 Act."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [
+   "The Arbitration Act, 1940 was repealed by the Arbitration and Conciliation Act, 1996. This article concerns the 1940 Act only."
+  ],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 22
+  }
+ },
+ {
+  "article": 120,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "Under the Code of Civil Procedure, 1908 (5 of 1908), to have the legal representative of a deceased plaintiff or appellant or of a deceased defendant or respondent, made a party.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "120",
+    "sub": null,
+    "description": "Under the Code of Civil Procedure, 1908 (5 of 1908), to have the legal representative of a deceased plaintiff or appellant or of a deceased defendant or respondent, made a party.",
+    "proviso": null,
+    "period": {
+     "value": 90,
+     "unit": "days",
+     "text": "Ninety days"
+    },
+    "time_begins": "The date of death of the plaintiff, appellant, defendant or respondent, as the case may be.",
+    "plain_note": "Bringing the heirs of a dead party onto the court record."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 22
+  }
+ },
+ {
+  "article": 121,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "Under the same Code for an order to set aside an abatement.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "121",
+    "sub": null,
+    "description": "Under the same Code for an order to set aside an abatement.",
+    "proviso": null,
+    "period": {
+     "value": 60,
+     "unit": "days",
+     "text": "Sixty days"
+    },
+    "time_begins": "The date of abatement.",
+    "plain_note": "Asking the court to revive a case that lapsed because a party died."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 22
+  }
+ },
+ {
+  "article": 122,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "To restore a suit or appeal or application for review or revision dismissed for default of appearance or for want of prosecution or for failure to pay costs of service of process or to furnish security for costs.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "122",
+    "sub": null,
+    "description": "To restore a suit or appeal or application for review or revision dismissed for default of appearance or for want of prosecution or for failure to pay costs of service of process or to furnish security for costs.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of dismissal.",
+    "plain_note": "Restoring a case dismissed for non-appearance or for failing to take a required step."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 22
+  }
+ },
+ {
+  "article": 123,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "To set aside a decree passed ex parte or to rehear an appeal decreed or heard ex parte.",
+  "explanation": "For the purpose of this article, substituted service under rule 20 of Order V of the Code of Civil Procedure, 1908 (5 of 1908) shall not be deemed to be due service.",
+  "entries": [
+   {
+    "ref": "123",
+    "sub": null,
+    "description": "To set aside a decree passed ex parte or to rehear an appeal decreed or heard ex parte.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of the decree or where the summons or notice was not duly served, when the applicant had knowledge of the decree.",
+    "plain_note": "Asking to cancel a decision given in your absence, or to rehear an appeal decided that way."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 23
+  }
+ },
+ {
+  "article": 124,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "For a review of judgment by a court other than the Supreme Court.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "124",
+    "sub": null,
+    "description": "For a review of judgment by a court other than the Supreme Court.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of the decree or order.",
+    "plain_note": "Asking a court below the Supreme Court to review its judgment."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 23
+  }
+ },
+ {
+  "article": 125,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "To record an adjustment or satisfaction of a decree.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "125",
+    "sub": null,
+    "description": "To record an adjustment or satisfaction of a decree.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "When the payment or adjustment is made.",
+    "plain_note": "Recording that a decree has been paid or settled."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 23
+  }
+ },
+ {
+  "article": 126,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "For the payment of the amount of a decree by instalments.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "126",
+    "sub": null,
+    "description": "For the payment of the amount of a decree by instalments.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of the decree.",
+    "plain_note": "Asking to pay a decree in instalments."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 23
+  }
+ },
+ {
+  "article": 127,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "To set aside a sale in execution of a decree, including any such application by a judgment-debtor.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "127",
+    "sub": null,
+    "description": "To set aside a sale in execution of a decree, including any such application by a judgment-debtor.",
+    "proviso": null,
+    "period": {
+     "value": 60,
+     "unit": "days",
+     "text": "Sixty days"
+    },
+    "time_begins": "The date of the sale.",
+    "plain_note": "Asking to cancel a sale held to satisfy a decree."
+   }
+  ],
+  "amendments": [
+   "Subs. by Act 104 of 1976, s. 98, for \"Thirty days\" (w.e.f. 9-9-1976)."
+  ],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 23
+  }
+ },
+ {
+  "article": 128,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "For possession by one dispossessed of immovable property and disputing the right of the decree-holder or purchaser at a sale in execution of a decree.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "128",
+    "sub": null,
+    "description": "For possession by one dispossessed of immovable property and disputing the right of the decree-holder or purchaser at a sale in execution of a decree.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of the dispossession.",
+    "plain_note": "A person put out of property in execution disputing the other side's right."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 23
+  }
+ },
+ {
+  "article": 129,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "For possession after removing resistance or obstruction to delivery of possession of immovable property decreed or sold in execution of a decree.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "129",
+    "sub": null,
+    "description": "For possession after removing resistance or obstruction to delivery of possession of immovable property decreed or sold in execution of a decree.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of resistance or obstruction.",
+    "plain_note": "Getting possession after someone resisted delivery of property under a decree."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 23
+  }
+ },
+ {
+  "article": 130,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "For leave to appeal as a pauper—",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "130(a)",
+    "sub": "a",
+    "description": "to the High Court;",
+    "proviso": null,
+    "period": {
+     "value": 60,
+     "unit": "days",
+     "text": "Sixty days"
+    },
+    "time_begins": "The date of decree appealed from.",
+    "plain_note": "Asking to appeal to a High Court without paying court fees, as a poor person."
+   },
+   {
+    "ref": "130(b)",
+    "sub": "b",
+    "description": "to any other court.",
+    "proviso": null,
+    "period": {
+     "value": 30,
+     "unit": "days",
+     "text": "Thirty days"
+    },
+    "time_begins": "The date of decree appealed from.",
+    "plain_note": "Asking to appeal to another court without paying court fees, as a poor person."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 23
+  }
+ },
+ {
+  "article": 131,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "To any court for the exercise of its powers of revision under the Code of Civil Procedure, 1908 (5 of 1908), or the Code of Criminal Procedure, 1898 (5 of 1898).",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "131",
+    "sub": null,
+    "description": "To any court for the exercise of its powers of revision under the Code of Civil Procedure, 1908 (5 of 1908), or the Code of Criminal Procedure, 1898 (5 of 1898).",
+    "proviso": null,
+    "period": {
+     "value": 90,
+     "unit": "days",
+     "text": "Ninety days"
+    },
+    "time_begins": "The date of the decree or order or sentence sought to be revised.",
+    "plain_note": "Asking a higher court to revise an order, under the civil or criminal procedure codes."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [
+   "This article names the Code of Criminal Procedure, 1898. That Code was replaced by the Code of 1973 and then by the Bharatiya Nagarik Suraksha Sanhita, 2023. Check how the reference applies before relying on it."
+  ],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 23
+  }
+ },
+ {
+  "article": 132,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "To the High Court for a certificate of fitness to appeal to the Supreme Court under clause (1) of article 132, article 133 or sub-clause (c) of clause (1) of article 134 of the Constitution or under any other law for the time being in force.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "132",
+    "sub": null,
+    "description": "To the High Court for a certificate of fitness to appeal to the Supreme Court under clause (1) of article 132, article 133 or sub-clause (c) of clause (1) of article 134 of the Constitution or under any other law for the time being in force.",
+    "proviso": null,
+    "period": {
+     "value": 60,
+     "unit": "days",
+     "text": "Sixty days"
+    },
+    "time_begins": "The date of the decree, order or sentence.",
+    "plain_note": "Asking a High Court for a certificate to appeal to the Supreme Court."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 23
+  }
+ },
+ {
+  "article": 133,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "To the Supreme Court for special leave to appeal,—",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "133(a)",
+    "sub": "a",
+    "description": "in a case involving death sentence;",
+    "proviso": null,
+    "period": {
+     "value": 60,
+     "unit": "days",
+     "text": "Sixty days"
+    },
+    "time_begins": "The date of the judgment final order or sentence.",
+    "plain_note": "Special leave to appeal to the Supreme Court in a death sentence case."
+   },
+   {
+    "ref": "133(b)",
+    "sub": "b",
+    "description": "in a case where leave to appeal was refused by the High Court;",
+    "proviso": null,
+    "period": {
+     "value": 60,
+     "unit": "days",
+     "text": "Sixty days"
+    },
+    "time_begins": "The date of the order of refusal.",
+    "plain_note": "Special leave after the High Court refused permission to appeal."
+   },
+   {
+    "ref": "133(c)",
+    "sub": "c",
+    "description": "in any other case.",
+    "proviso": null,
+    "period": {
+     "value": 90,
+     "unit": "days",
+     "text": "Ninety days"
+    },
+    "time_begins": "The date of the judgment or order.",
+    "plain_note": "Special leave to appeal in any other case."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 24
+  }
+ },
+ {
+  "article": 134,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "For delivery of possession by a purchaser of immovable property at a sale in execution of a decree.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "134",
+    "sub": null,
+    "description": "For delivery of possession by a purchaser of immovable property at a sale in execution of a decree.",
+    "proviso": null,
+    "period": {
+     "value": 1,
+     "unit": "years",
+     "text": "One year"
+    },
+    "time_begins": "When the sale becomes absolute.",
+    "plain_note": "A buyer at a court sale asking to be given possession."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 24
+  }
+ },
+ {
+  "article": 135,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "For the enforcement of a decree granting a mandatory injunction.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "135",
+    "sub": null,
+    "description": "For the enforcement of a decree granting a mandatory injunction.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "The date of the decree or where a date is fixed for performance, such date.",
+    "plain_note": "Enforcing a decree that orders someone to do something."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 24
+  }
+ },
+ {
+  "article": 136,
+  "division": "applications",
+  "part": "Applications in specified cases",
+  "description": "For the execution of any decree (other than a decree granting a mandatory injunction) or order of any civil court.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "136",
+    "sub": null,
+    "description": "For the execution of any decree (other than a decree granting a mandatory injunction) or order of any civil court.",
+    "proviso": "Provided that an application for the enforcement or execution of a decree granting a perpetual injunction shall not be subject to any period of limitation.",
+    "period": {
+     "value": 12,
+     "unit": "years",
+     "text": "Twelve years"
+    },
+    "time_begins": "When the decree or order becomes enforceable or where the decree or any subsequent order directs any payment of money or the delivery of any property to be made at a certain date or at recurring periods, when default in making the payment or delivery in respect of which execution is sought, takes place.",
+    "plain_note": "Executing any other civil court decree or order."
+   }
+  ],
+  "amendments": [
+   "Subs. by Act 53 of 1964, s. 3 and the Second Schedule, for \"Where\" (w.e.f. 12-12-1964.)"
+  ],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 24
+  }
+ },
+ {
+  "article": 137,
+  "division": "applications",
+  "part": "Other application",
+  "description": "Any other application for which no period of limitation is provided elsewhere in this Division.",
+  "explanation": null,
+  "entries": [
+   {
+    "ref": "137",
+    "sub": null,
+    "description": "Any other application for which no period of limitation is provided elsewhere in this Division.",
+    "proviso": null,
+    "period": {
+     "value": 3,
+     "unit": "years",
+     "text": "Three years"
+    },
+    "time_begins": "When the right to apply accrues.",
+    "plain_note": "The fallback for any application that no other article in this Division covers."
+   }
+  ],
+  "amendments": [],
+  "law_notes": [],
+  "source": {
+   "document": "The Limitation Act, 1963 (Act 36 of 1963), Schedule; Tripura High Court copy",
+   "page": 24
+  }
+ }
+]

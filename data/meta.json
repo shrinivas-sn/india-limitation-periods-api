@@ -1,0 +1,26 @@
+{
+  "attribution": "The Limitation Act, 1963 (Act 36 of 1963), from the copy published by the High Court of Tripura. Plain-language notes are original to this project.",
+  "source_name": "The Limitation Act, 1963, Schedule (High Court of Tripura copy)",
+  "source_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Limitation%20Act,%202019.pdf",
+  "license": "Act of Parliament, reproduced with original commentary under section 52(1)(q)(ii) of the Copyright Act, 1957.",
+  "latest_fetched_at": "2026-12-26",
+  "counts": {
+    "articles": 137,
+    "entries": 152
+  },
+  "sources": [
+    {
+      "file": "limitation-act-1963-tripura-high-court-copy.pdf",
+      "url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Limitation%20Act,%202019.pdf",
+      "date": "2026-12-26",
+      "sha256": "508feabba1a8039d2d30fd74ddfec2155d912c44c63f988947f95e0a5a92176c"
+    },
+    {
+      "file": "lim.txt",
+      "url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Limitation%20Act,%202019.pdf",
+      "date": "2026-12-26",
+      "sha256": "554dbdc397b25b8b4f96b68d857fe1cb636ed68de29102360c006297d4395ac0",
+      "note": "pdftotext -raw of the PDF above"
+    }
+  ]
+}
